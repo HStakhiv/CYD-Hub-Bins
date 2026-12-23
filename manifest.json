@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.23-1949",
+  "release": "v2026.12.23-2007",
   "modules": [
     {
       "id": "ua_alerts",
@@ -48,6 +48,14 @@
       "desc": "Animated fireplace screensaver",
       "version": "v2026.12.23-1949",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/fireplace.bin"
+    },
+    {
+      "id": "newyear",
+      "name": "New Year",
+      "category": "Screensavers",
+      "desc": "5 festive screensaver scenes",
+      "version": "v2026.12.23-2007",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/newyear.bin"
     }
   ]
 }
