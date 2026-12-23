@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.23-1902",
+  "release": "v2026.12.23-1934",
   "modules": [
     {
       "id": "ua_alerts",
@@ -32,6 +32,14 @@
       "desc": "NTP clock + 25/5 focus timer",
       "version": "v2026.12.23-1902",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pomodoro.bin"
+    },
+    {
+      "id": "aqi",
+      "name": "Air Quality (AQI)",
+      "category": "Weather",
+      "desc": "Live EU/US AQI & PM2.5",
+      "version": "v2026.12.23-1934",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/aqi.bin"
     }
   ]
 }
