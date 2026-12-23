@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.23-1934",
+  "release": "v2026.12.23-1949",
   "modules": [
     {
       "id": "ua_alerts",
@@ -40,6 +40,14 @@
       "desc": "Live EU/US AQI & PM2.5",
       "version": "v2026.12.23-1934",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/aqi.bin"
+    },
+    {
+      "id": "fireplace",
+      "name": "Fireplace",
+      "category": "Screensavers",
+      "desc": "Animated fireplace screensaver",
+      "version": "v2026.12.23-1949",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/fireplace.bin"
     }
   ]
 }
