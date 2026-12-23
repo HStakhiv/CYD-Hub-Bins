@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.23-2019",
+  "release": "v2026.12.23-2032",
   "modules": [
     {
       "id": "ua_alerts",
@@ -21,8 +21,8 @@
       "id": "weather",
       "name": "Weather Forecast",
       "category": "Weather",
-      "desc": "Current & 3-day Open-Meteo",
-      "version": "v2026.12.23-1902",
+      "desc": "5-day graphic forecast & search",
+      "version": "v2026.12.23-2032",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/weather.bin"
     },
     {
