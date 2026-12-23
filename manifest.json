@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.23-2007",
+  "release": "v2026.12.23-2019",
   "modules": [
     {
       "id": "ua_alerts",
@@ -56,6 +56,14 @@
       "desc": "5 festive screensaver scenes",
       "version": "v2026.12.23-2007",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/newyear.bin"
+    },
+    {
+      "id": "sheep",
+      "name": "Sheep",
+      "category": "Screensavers",
+      "desc": "Interactive eSheep pasture",
+      "version": "v2026.12.23-2019",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/sheep.bin"
     }
   ]
 }
