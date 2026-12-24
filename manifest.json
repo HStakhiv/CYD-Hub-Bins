@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.24-1250",
+  "release": "v2026.12.24-1251",
   "modules": [
     {
       "id": "ua_alerts",
@@ -38,7 +38,7 @@
       "name": "Air Quality (AQI)",
       "category": "Weather",
       "desc": "Styled AQI gauge & city search",
-      "version": "v2026.12.23-2046",
+      "version": "v2026.12.24-1251",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/aqi.bin"
     },
     {
