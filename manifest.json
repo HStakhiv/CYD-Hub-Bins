@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1919",
+  "release": "v2026.12.25-1925",
   "modules": [
     {
       "id": "ua_alerts",
@@ -136,6 +136,14 @@
       "desc": "Conway automaton & touch draw",
       "version": "v2026.12.25-1919",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/life.bin"
+    },
+    {
+      "id": "solar",
+      "name": "Solar System",
+      "category": "Screensavers",
+      "desc": "8 planets, Moon, rings & orbits",
+      "version": "v2026.12.25-1925",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/solar.bin"
     }
   ]
 }
