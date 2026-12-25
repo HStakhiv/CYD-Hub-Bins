@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1810",
+  "release": "v2026.12.25-1830",
   "modules": [
     {
       "id": "ua_alerts",
@@ -24,6 +24,14 @@
       "desc": "Vivid rates, delta & 14d chart",
       "version": "v2026.12.25-1124",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/currency.bin"
+    },
+    {
+      "id": "crypto",
+      "name": "Crypto Tracker",
+      "category": "Finance",
+      "desc": "Live Binance prices & 24h chart",
+      "version": "v2026.12.25-1830",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/crypto.bin"
     },
     {
       "id": "weather",
