@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1851",
+  "release": "v2026.12.25-1900",
   "modules": [
     {
       "id": "ua_alerts",
@@ -104,6 +104,14 @@
       "desc": "Matrix, DVD, Synthwave & Stars",
       "version": "v2026.12.25-1851",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/retro.bin"
+    },
+    {
+      "id": "aquarium",
+      "name": "Aquarium",
+      "category": "Screensavers",
+      "desc": "Interactive reef fish & feeding",
+      "version": "v2026.12.25-1900",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/aquarium.bin"
     }
   ]
 }
