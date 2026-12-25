@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1124",
+  "release": "v2026.12.25-1146",
   "modules": [
     {
       "id": "ua_alerts",
@@ -40,6 +40,14 @@
       "desc": "Styled AQI gauge & city search",
       "version": "v2026.12.24-1251",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/aqi.bin"
+    },
+    {
+      "id": "weather_map",
+      "name": "Weather Map",
+      "category": "Weather",
+      "desc": "Live radar, temp & wind map",
+      "version": "v2026.12.25-1146",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/weather_map.bin"
     },
     {
       "id": "fireplace",
