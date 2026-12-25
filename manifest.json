@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1942",
+  "release": "v2026.12.25-1950",
   "modules": [
     {
       "id": "ua_alerts",
@@ -160,6 +160,14 @@
       "desc": "2.4GHz channel graph & RSSI meter",
       "version": "v2026.12.25-1936",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/wifi_scan.bin"
+    },
+    {
+      "id": "news",
+      "name": "News / RSS",
+      "category": "Tools",
+      "desc": "Live UA & Tech RSS news reader",
+      "version": "v2026.12.25-1950",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/news.bin"
     }
   ]
 }
