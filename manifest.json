@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1900",
+  "release": "v2026.12.25-1907",
   "modules": [
     {
       "id": "ua_alerts",
@@ -112,6 +112,14 @@
       "desc": "Interactive reef fish & feeding",
       "version": "v2026.12.25-1900",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/aquarium.bin"
+    },
+    {
+      "id": "lavalamp",
+      "name": "Lava Lamp",
+      "category": "Screensavers",
+      "desc": "Smooth metaballs & 4 palettes",
+      "version": "v2026.12.25-1907",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/lavalamp.bin"
     }
   ]
 }
