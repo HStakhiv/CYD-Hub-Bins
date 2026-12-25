@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-2006",
+  "release": "v2026.12.25-2017",
   "modules": [
     {
       "id": "ua_alerts",
@@ -176,6 +176,14 @@
       "desc": "BLE HID media & volume remote",
       "version": "v2026.12.25-2006",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/media_ble.bin"
+    },
+    {
+      "id": "dice",
+      "name": "Dice Roller",
+      "category": "Tools",
+      "desc": "RPG dice, coin flip & 8-Ball",
+      "version": "v2026.12.25-2017",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/dice.bin"
     }
   ]
 }
