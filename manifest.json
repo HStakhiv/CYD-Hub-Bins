@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1217",
+  "release": "v2026.12.25-1219",
   "modules": [
     {
       "id": "ua_alerts",
@@ -46,7 +46,7 @@
       "name": "Clock Faces",
       "category": "Clocks",
       "desc": "10 stylish designer clock faces",
-      "version": "v2026.12.25-1217",
+      "version": "v2026.12.25-1219",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/clock_faces.bin"
     },
     {
