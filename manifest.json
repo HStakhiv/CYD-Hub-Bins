@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1936",
+  "release": "v2026.12.25-1942",
   "modules": [
     {
       "id": "ua_alerts",
@@ -56,6 +56,14 @@
       "desc": "10 stylish designer clock faces",
       "version": "v2026.12.25-1219",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/clock_faces.bin"
+    },
+    {
+      "id": "worldclock",
+      "name": "World Clock",
+      "category": "Clocks",
+      "desc": "4-city live NTP clock + auto DST",
+      "version": "v2026.12.25-1942",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/worldclock.bin"
     },
     {
       "id": "aqi",
