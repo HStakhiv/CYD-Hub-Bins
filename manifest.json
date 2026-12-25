@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.24-1251",
+  "release": "v2026.12.25-1124",
   "modules": [
     {
       "id": "ua_alerts",
@@ -13,8 +13,8 @@
       "id": "currency",
       "name": "NBU Currency Rates",
       "category": "Finance",
-      "desc": "4 custom UAH exchange slots",
-      "version": "v2026.12.23-1902",
+      "desc": "Vivid rates, delta & 14d chart",
+      "version": "v2026.12.25-1124",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/currency.bin"
     },
     {
