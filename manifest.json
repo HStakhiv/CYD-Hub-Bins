@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1956",
+  "release": "v2026.12.25-2006",
   "modules": [
     {
       "id": "ua_alerts",
@@ -168,6 +168,14 @@
       "desc": "Live UA & Tech RSS news reader",
       "version": "v2026.12.25-1950",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/news.bin"
+    },
+    {
+      "id": "media_ble",
+      "name": "Media Remote",
+      "category": "Tools",
+      "desc": "BLE HID media & volume remote",
+      "version": "v2026.12.25-2006",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/media_ble.bin"
     }
   ]
 }
