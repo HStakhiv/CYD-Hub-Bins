@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1925",
+  "release": "v2026.12.25-1936",
   "modules": [
     {
       "id": "ua_alerts",
@@ -144,6 +144,14 @@
       "desc": "8 planets, Moon, rings & orbits",
       "version": "v2026.12.25-1925",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/solar.bin"
+    },
+    {
+      "id": "wifi_scan",
+      "name": "Wi-Fi Scanner",
+      "category": "Tools",
+      "desc": "2.4GHz channel graph & RSSI meter",
+      "version": "v2026.12.25-1936",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/wifi_scan.bin"
     }
   ]
 }
