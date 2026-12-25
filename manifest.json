@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1914",
+  "release": "v2026.12.25-1919",
   "modules": [
     {
       "id": "ua_alerts",
@@ -128,6 +128,14 @@
       "desc": "Raindrops on glass & city bokeh",
       "version": "v2026.12.25-1914",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/rain.bin"
+    },
+    {
+      "id": "life",
+      "name": "Game of Life",
+      "category": "Screensavers",
+      "desc": "Conway automaton & touch draw",
+      "version": "v2026.12.25-1919",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/life.bin"
     }
   ]
 }
