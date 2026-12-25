@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1907",
+  "release": "v2026.12.25-1914",
   "modules": [
     {
       "id": "ua_alerts",
@@ -120,6 +120,14 @@
       "desc": "Smooth metaballs & 4 palettes",
       "version": "v2026.12.25-1907",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/lavalamp.bin"
+    },
+    {
+      "id": "rain",
+      "name": "Rain Window",
+      "category": "Screensavers",
+      "desc": "Raindrops on glass & city bokeh",
+      "version": "v2026.12.25-1914",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/rain.bin"
     }
   ]
 }
