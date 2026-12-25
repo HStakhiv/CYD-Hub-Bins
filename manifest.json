@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1950",
+  "release": "v2026.12.25-1956",
   "modules": [
     {
       "id": "ua_alerts",
@@ -61,8 +61,8 @@
       "id": "worldclock",
       "name": "World Clock",
       "category": "Clocks",
-      "desc": "4-city live NTP clock + auto DST",
-      "version": "v2026.12.25-1942",
+      "desc": "4-city NTP clock + global search",
+      "version": "v2026.12.25-1956",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/worldclock.bin"
     },
     {
