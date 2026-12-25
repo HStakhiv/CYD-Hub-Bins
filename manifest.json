@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1830",
+  "release": "v2026.12.25-1842",
   "modules": [
     {
       "id": "ua_alerts",
@@ -96,6 +96,14 @@
       "desc": "Interactive eSheep pasture",
       "version": "v2026.12.23-2019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/sheep.bin"
+    },
+    {
+      "id": "matrix",
+      "name": "Matrix",
+      "category": "Screensavers",
+      "desc": "Digital rain with 4 color themes",
+      "version": "v2026.12.25-1842",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/matrix.bin"
     }
   ]
 }
