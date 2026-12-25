@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-2017",
+  "release": "v2026.12.25-2028",
   "modules": [
     {
       "id": "ua_alerts",
@@ -182,7 +182,7 @@
       "name": "Dice Roller",
       "category": "Tools",
       "desc": "RPG dice, coin flip & 8-Ball",
-      "version": "v2026.12.25-2017",
+      "version": "v2026.12.25-2028",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/dice.bin"
     }
   ]
