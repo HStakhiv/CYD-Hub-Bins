@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.25-1200",
+  "release": "v2026.12.25-1217",
   "modules": [
     {
       "id": "ua_alerts",
@@ -37,9 +37,17 @@
       "id": "pomodoro",
       "name": "Clock & Pomodoro",
       "category": "Clocks",
-      "desc": "NTP clock + 25/5 focus timer",
-      "version": "v2026.12.23-1902",
+      "desc": "Styled clock + 360 ring timer",
+      "version": "v2026.12.25-1217",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pomodoro.bin"
+    },
+    {
+      "id": "clock_faces",
+      "name": "Clock Faces",
+      "category": "Clocks",
+      "desc": "10 stylish designer clock faces",
+      "version": "v2026.12.25-1217",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/clock_faces.bin"
     },
     {
       "id": "aqi",
