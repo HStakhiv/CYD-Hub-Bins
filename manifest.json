@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.26-1634",
+  "release": "v2026.12.26-1850",
   "modules": [
     {
       "id": "ua_alerts",
@@ -216,6 +216,14 @@
       "desc": "RPG dice, coin flip & 8-Ball",
       "version": "v2026.12.26-1143",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/dice.bin"
+    },
+    {
+      "id": "pvz",
+      "name": "Lawn Defense",
+      "category": "Games",
+      "desc": "PvZ defense game & AI demo",
+      "version": "v2026.12.26-1850",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pvz.bin"
     }
   ]
 }
