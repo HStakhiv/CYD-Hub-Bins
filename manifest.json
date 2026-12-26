@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.26-1235",
+  "release": "v2026.12.26-1253",
   "modules": [
     {
       "id": "ua_alerts",
@@ -16,6 +16,14 @@
       "desc": "City alert & live air targets",
       "version": "v2026.12.25-1200",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/city_alerts.bin"
+    },
+    {
+      "id": "rad",
+      "name": "Rad Tracker",
+      "category": "Alerts",
+      "desc": "Pip-Boy Geiger counter & Safecast",
+      "version": "v2026.12.26-1253",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/rad.bin"
     },
     {
       "id": "currency",
