@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.26-1143",
+  "release": "v2026.12.26-1158",
   "modules": [
     {
       "id": "ua_alerts",
@@ -64,6 +64,14 @@
       "desc": "4-city NTP clock + global search",
       "version": "v2026.12.25-1956",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/worldclock.bin"
+    },
+    {
+      "id": "timer",
+      "name": "Timer & Stopwatch",
+      "category": "Clocks",
+      "desc": "Radial countdown & lap stopwatch",
+      "version": "v2026.12.26-1158",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/timer.bin"
     },
     {
       "id": "aqi",
