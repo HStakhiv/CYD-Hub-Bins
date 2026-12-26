@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.26-1345",
+  "release": "v2026.12.26-1556",
   "modules": [
     {
       "id": "ua_alerts",
@@ -80,6 +80,14 @@
       "desc": "Radial countdown & lap stopwatch",
       "version": "v2026.12.26-1158",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/timer.bin"
+    },
+    {
+      "id": "pip_dash",
+      "name": "Pip-Boy Dash",
+      "category": "Clocks",
+      "desc": "Fallout CRT clock, weather & AQI",
+      "version": "v2026.12.26-1556",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pip_dash.bin"
     },
     {
       "id": "aqi",
