@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.26-1621",
+  "release": "v2026.12.26-1634",
   "modules": [
     {
       "id": "ua_alerts",
@@ -24,6 +24,14 @@
       "desc": "Pip-Boy Geiger counter & Safecast",
       "version": "v2026.12.26-1620",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/rad.bin"
+    },
+    {
+      "id": "vault_power",
+      "name": "Vault Power",
+      "category": "Alerts",
+      "desc": "UA outage schedule & reactor core",
+      "version": "v2026.12.26-1634",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/vault_power.bin"
     },
     {
       "id": "currency",
