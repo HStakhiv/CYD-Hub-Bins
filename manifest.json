@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.26-1620",
+  "release": "v2026.12.26-1621",
   "modules": [
     {
       "id": "ua_alerts",
@@ -86,7 +86,7 @@
       "name": "Pip-Boy Dash",
       "category": "Clocks",
       "desc": "Fallout CRT clock, weather & AQI",
-      "version": "v2026.12.26-1602",
+      "version": "v2026.12.26-1621",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pip_dash.bin"
     },
     {
