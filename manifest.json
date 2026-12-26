@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.26-1223",
+  "release": "v2026.12.26-1235",
   "modules": [
     {
       "id": "ua_alerts",
@@ -86,7 +86,7 @@
       "name": "Weather Radar",
       "category": "Weather",
       "desc": "Dark map, live radar, temp & wind",
-      "version": "v2026.12.26-1223",
+      "version": "v2026.12.26-1235",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/weather_map.bin"
     },
     {
