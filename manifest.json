@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.26-1304",
+  "release": "v2026.12.26-1345",
   "modules": [
     {
       "id": "ua_alerts",
@@ -22,7 +22,7 @@
       "name": "Rad Tracker",
       "category": "Alerts",
       "desc": "Pip-Boy Geiger counter & Safecast",
-      "version": "v2026.12.26-1304",
+      "version": "v2026.12.26-1345",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/rad.bin"
     },
     {
