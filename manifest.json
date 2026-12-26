@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.26-1910",
+  "release": "v2026.12.26-1933",
   "modules": [
     {
       "id": "ua_alerts",
@@ -96,6 +96,14 @@
       "desc": "Fallout CRT clock, weather & AQI",
       "version": "v2026.12.26-1621",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pip_dash.bin"
+    },
+    {
+      "id": "countdown",
+      "name": "Countdowns",
+      "category": "Clocks",
+      "desc": "4 customizable event countdowns",
+      "version": "v2026.12.26-1933",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/countdown.bin"
     },
     {
       "id": "aqi",
