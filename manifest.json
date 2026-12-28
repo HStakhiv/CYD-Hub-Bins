@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.26-1933",
+  "release": "v2026.12.28-1037",
   "modules": [
     {
       "id": "ua_alerts",
@@ -8,6 +8,14 @@
       "desc": "Live air raid alert map",
       "version": "v2026.12.23-1902",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/ua_alerts.bin"
+    },
+    {
+      "id": "alerts_radar",
+      "name": "Alerts + Targets",
+      "category": "Alerts",
+      "desc": "UA alert map + live air targets",
+      "version": "v2026.12.28-1037",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/alerts_radar.bin"
     },
     {
       "id": "city_alerts",
