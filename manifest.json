@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.28-1201",
+  "release": "v2026.12.28-1206",
   "modules": [
     {
       "id": "ua_alerts",
@@ -14,7 +14,7 @@
       "name": "Alerts + Targets",
       "category": "Alerts",
       "desc": "UA alert map + live air targets",
-      "version": "v2026.12.28-1201",
+      "version": "v2026.12.28-1206",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/alerts_radar.bin"
     },
     {
