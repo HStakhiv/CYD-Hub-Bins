@@ -1,12 +1,12 @@
 {
-  "release": "v2026.12.29-2056",
+  "release": "v2026.12.29-2210",
   "modules": [
     {
       "id": "ua_alerts",
       "name": "Ukraine Air Alerts",
       "category": "Alerts",
       "desc": "Live air raid alert map",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/ua_alerts.bin"
     },
     {
@@ -14,7 +14,7 @@
       "name": "Alerts + Targets",
       "category": "Alerts",
       "desc": "UA alert map + live air targets",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/alerts_radar.bin"
     },
     {
@@ -22,7 +22,7 @@
       "name": "City Air Alerts",
       "category": "Alerts",
       "desc": "City alert & live air targets",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/city_alerts.bin"
     },
     {
@@ -30,7 +30,7 @@
       "name": "Rad Tracker",
       "category": "Alerts",
       "desc": "Pip-Boy Geiger counter & Safecast",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/rad.bin"
     },
     {
@@ -38,7 +38,7 @@
       "name": "Vault Power",
       "category": "Alerts",
       "desc": "UA outage schedule & reactor core",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/vault_power.bin"
     },
     {
@@ -46,7 +46,7 @@
       "name": "NBU Currency Rates",
       "category": "Finance",
       "desc": "Vivid rates, delta & 14d chart",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/currency.bin"
     },
     {
@@ -54,7 +54,7 @@
       "name": "Crypto Tracker",
       "category": "Finance",
       "desc": "Live Binance prices & 24h chart",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/crypto.bin"
     },
     {
@@ -62,7 +62,7 @@
       "name": "Weather Forecast",
       "category": "Weather",
       "desc": "5-day graphic forecast & search",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/weather.bin"
     },
     {
@@ -70,7 +70,7 @@
       "name": "Clock & Pomodoro",
       "category": "Clocks",
       "desc": "Styled clock + 360 ring timer",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pomodoro.bin"
     },
     {
@@ -78,7 +78,7 @@
       "name": "Clock Faces",
       "category": "Clocks",
       "desc": "10 stylish designer clock faces",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/clock_faces.bin"
     },
     {
@@ -86,7 +86,7 @@
       "name": "World Clock",
       "category": "Clocks",
       "desc": "4-city NTP clock + global search",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/worldclock.bin"
     },
     {
@@ -94,7 +94,7 @@
       "name": "Timer & Stopwatch",
       "category": "Clocks",
       "desc": "Radial countdown & lap stopwatch",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/timer.bin"
     },
     {
@@ -102,7 +102,7 @@
       "name": "Pip-Boy Dash",
       "category": "Clocks",
       "desc": "Fallout CRT clock, weather & AQI",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pip_dash.bin"
     },
     {
@@ -110,7 +110,7 @@
       "name": "Countdowns",
       "category": "Clocks",
       "desc": "4 customizable event countdowns",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/countdown.bin"
     },
     {
@@ -118,7 +118,7 @@
       "name": "Air Quality (AQI)",
       "category": "Weather",
       "desc": "Styled AQI gauge & city search",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/aqi.bin"
     },
     {
@@ -126,7 +126,7 @@
       "name": "Weather Radar",
       "category": "Weather",
       "desc": "Dark map, live radar, temp & wind",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/weather_map.bin"
     },
     {
@@ -134,7 +134,7 @@
       "name": "Fireplace",
       "category": "Screensavers",
       "desc": "Animated fireplace screensaver",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/fireplace.bin"
     },
     {
@@ -142,7 +142,7 @@
       "name": "New Year",
       "category": "Screensavers",
       "desc": "5 festive screensaver scenes",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/newyear.bin"
     },
     {
@@ -150,7 +150,7 @@
       "name": "Sheep",
       "category": "Screensavers",
       "desc": "Interactive eSheep pasture",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/sheep.bin"
     },
     {
@@ -158,7 +158,7 @@
       "name": "Retro Pack",
       "category": "Screensavers",
       "desc": "Matrix, DVD, Synthwave & Stars",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/retro.bin"
     },
     {
@@ -166,7 +166,7 @@
       "name": "Aquarium",
       "category": "Screensavers",
       "desc": "Interactive reef fish & feeding",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/aquarium.bin"
     },
     {
@@ -174,7 +174,7 @@
       "name": "Lava Lamp",
       "category": "Screensavers",
       "desc": "Smooth metaballs & 4 palettes",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/lavalamp.bin"
     },
     {
@@ -182,7 +182,7 @@
       "name": "Rain Window",
       "category": "Screensavers",
       "desc": "Raindrops on glass & city bokeh",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/rain.bin"
     },
     {
@@ -190,7 +190,7 @@
       "name": "Game of Life",
       "category": "Screensavers",
       "desc": "Conway automaton & touch draw",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/life.bin"
     },
     {
@@ -198,7 +198,7 @@
       "name": "Solar System",
       "category": "Screensavers",
       "desc": "8 planets, Moon, rings & orbits",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/solar.bin"
     },
     {
@@ -206,7 +206,7 @@
       "name": "Wi-Fi Scanner",
       "category": "Tools",
       "desc": "2.4GHz channel graph & RSSI meter",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/wifi_scan.bin"
     },
     {
@@ -214,7 +214,7 @@
       "name": "News / RSS",
       "category": "Tools",
       "desc": "Live UA & Tech RSS news reader",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/news.bin"
     },
     {
@@ -222,7 +222,7 @@
       "name": "Media Remote",
       "category": "Tools",
       "desc": "BLE HID media & volume remote",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/media_ble.bin"
     },
     {
@@ -230,7 +230,7 @@
       "name": "Dice Roller",
       "category": "Tools",
       "desc": "RPG dice, coin flip & 8-Ball",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/dice.bin"
     },
     {
@@ -238,7 +238,7 @@
       "name": "Lawn Defense",
       "category": "Games",
       "desc": "PvZ defense game & AI demo",
-      "version": "v2026.12.29-2056",
+      "version": "v2026.12.29-2210",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pvz.bin"
     }
   ]
