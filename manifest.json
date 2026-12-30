@@ -1,5 +1,5 @@
 {
-  "release": "v2026.12.30-1019",
+  "release": "v2026.12.30-1510",
   "modules": [
     {
       "id": "ua_alerts",
@@ -40,6 +40,14 @@
       "desc": "UA outage schedule & reactor core",
       "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/vault_power.bin"
+    },
+    {
+      "id": "pip_alert",
+      "name": "Pip-Boy Alert",
+      "category": "Alerts",
+      "desc": "Fallout dash + UA alerts & LED",
+      "version": "v2026.12.30-1510",
+      "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pip_alert.bin"
     },
     {
       "id": "currency",
