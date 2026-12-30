@@ -1,12 +1,12 @@
 {
-  "release": "v2026.12.29-2240",
+  "release": "v2026.12.30-1019",
   "modules": [
     {
       "id": "ua_alerts",
       "name": "Ukraine Air Alerts",
       "category": "Alerts",
       "desc": "Live air raid alert map",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/ua_alerts.bin"
     },
     {
@@ -14,7 +14,7 @@
       "name": "Alerts + Targets",
       "category": "Alerts",
       "desc": "UA alert map + live air targets",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/alerts_radar.bin"
     },
     {
@@ -22,7 +22,7 @@
       "name": "City Air Alerts",
       "category": "Alerts",
       "desc": "City alert & live air targets",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/city_alerts.bin"
     },
     {
@@ -30,7 +30,7 @@
       "name": "Rad Tracker",
       "category": "Alerts",
       "desc": "Pip-Boy Geiger counter & Safecast",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/rad.bin"
     },
     {
@@ -38,7 +38,7 @@
       "name": "Vault Power",
       "category": "Alerts",
       "desc": "UA outage schedule & reactor core",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/vault_power.bin"
     },
     {
@@ -46,7 +46,7 @@
       "name": "NBU Currency Rates",
       "category": "Finance",
       "desc": "Vivid rates, delta & 14d chart",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/currency.bin"
     },
     {
@@ -54,7 +54,7 @@
       "name": "Crypto Tracker",
       "category": "Finance",
       "desc": "Live Binance prices & 24h chart",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/crypto.bin"
     },
     {
@@ -62,7 +62,7 @@
       "name": "Weather Forecast",
       "category": "Weather",
       "desc": "5-day graphic forecast & search",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/weather.bin"
     },
     {
@@ -86,7 +86,7 @@
       "name": "World Clock",
       "category": "Clocks",
       "desc": "4-city NTP clock + global search",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/worldclock.bin"
     },
     {
@@ -102,7 +102,7 @@
       "name": "Pip-Boy Dash",
       "category": "Clocks",
       "desc": "Fallout CRT clock, weather & AQI",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/pip_dash.bin"
     },
     {
@@ -110,7 +110,7 @@
       "name": "Countdowns",
       "category": "Clocks",
       "desc": "4 customizable event countdowns",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/countdown.bin"
     },
     {
@@ -118,7 +118,7 @@
       "name": "Air Quality (AQI)",
       "category": "Weather",
       "desc": "Styled AQI gauge & city search",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/aqi.bin"
     },
     {
@@ -126,7 +126,7 @@
       "name": "Weather Radar",
       "category": "Weather",
       "desc": "Dark map, live radar, temp & wind",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/weather_map.bin"
     },
     {
@@ -214,7 +214,7 @@
       "name": "News / RSS",
       "category": "Tools",
       "desc": "Live UA & Tech RSS news reader",
-      "version": "v2026.12.29-2240",
+      "version": "v2026.12.30-1019",
       "url": "https://HStakhiv.github.io/CYD-Hub-Bins/bins/news.bin"
     },
     {
